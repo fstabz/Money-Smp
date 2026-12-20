@@ -1,0 +1,39 @@
+name: MoneySMP
+version: '${project.version}'
+main: com.moneysmp.MoneySMP
+api-version: '1.21.11'
+description: Money SMP style team event economy
+commands:
+  balance:
+    description: Check your balance
+    aliases: [bal, money]
+    usage: /balance [player]
+  pay:
+    description: Send money to another player
+    usage: /pay <player> <amount>
+  baltop:
+    description: Richest players
+    aliases: [richest]
+    usage: /baltop
+  sell:
+    description: Sell items for money
+    usage: /sell <hand|all>
+  eco:
+    description: Admin economy control
+    usage: /eco <give|take|set> <player> <amount>
+  msmp:
+    description: MoneySMP help and event admin commands
+    aliases: [moneysmp, ms]
+    usage: /msmp help
+  team:
+    description: View your team
+    usage: /team
+  standings:
+    description: Team standings
+    aliases: [teamtop]
+    usage: /standings
+permissions:
+  moneysmp.admin:
+    default: op
+  moneysmp.balance.others:
+    default: true

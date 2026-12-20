@@ -1,0 +1,58 @@
+# MoneySMP config. Use & colour codes in messages.
+currency-symbol: "$"
+
+# Everyone's balance when they first join (and when an event starts, if reset-balances-on-start is true)
+starting-balance: 0.0
+
+event:
+  # Event length in minutes while the server is running (7200 = 5 days)
+  duration-minutes: 7200
+  # If true, money can only be earned while an event is running (/msmp start)
+  require-active-event: true
+  # Reset every balance to starting-balance when /msmp start is used
+  reset-balances-on-start: true
+
+teams:
+  max-teams: 6
+  team-size: 6
+
+raiding:
+  # Distance (blocks) around a team's base that counts as its base
+  base-radius: 40
+  # Paid once per chest/barrel/etc. the first time an enemy team opens it inside a base
+  chest-reward: 50.0
+
+# Percent of a victim's balance the killer takes when a player from another team kills them.
+pvp-steal-percent: 10.0
+
+# Money earned for killing mobs (use Bukkit EntityType names)
+mob-rewards:
+  ZOMBIE: 5.0
+  SKELETON: 5.0
+  CREEPER: 8.0
+  SPIDER: 4.0
+  ENDERMAN: 15.0
+  WITHER_SKELETON: 25.0
+  BLAZE: 20.0
+  ENDER_DRAGON: 5000.0
+  WITHER: 3000.0
+
+# /sell prices per single item (use Bukkit Material names)
+sell-prices:
+  COAL: 2.0
+  IRON_INGOT: 8.0
+  GOLD_INGOT: 15.0
+  DIAMOND: 100.0
+  EMERALD: 60.0
+  NETHERITE_INGOT: 1000.0
+  WHEAT: 1.0
+  CARROT: 1.0
+  POTATO: 1.0
+  COBBLESTONE: 0.1
+
+messages:
+  prefix: "&6[MoneySMP] &r"
+  no-permission: "&cYou don't have permission."
+  player-not-found: "&cPlayer not found."
+  invalid-amount: "&cInvalid amount."
+  not-enough: "&cYou don't have enough money."
